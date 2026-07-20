@@ -35,7 +35,11 @@ This repository includes a complete project walkthrough video covering:
 - Features and implementation
 
 ▶️ **Watch the Project Video:**  
-**[Project Walkthrough & Explanation](YOUR_VIDEO_LINK_HERE)**
+**[Project Walkthrough & Explanation](
+
+https://github.com/user-attachments/assets/fdf784f4-3527-4ac9-9376-dd99092ebda3
+
+)**
 
 ---
 
